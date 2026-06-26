@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gorditas, Sopes, Huaraches & Pupusas: A Guide to Alondra's | Nampa, ID</title>
+<meta name="description" content="What gorditas, sopes, huaraches and pupusas are, and how to order the handmade Mexican plates at Alondra's in Nampa, Idaho.">
+<link rel="canonical" href="https://alondras-restaurant-nampa.vercel.app/blog.html">
+<meta property="og:title" content="Gorditas, Sopes, Huaraches & Pupusas: A Guide to Alondra's | Nampa, ID">
+<meta property="og:description" content="What gorditas, sopes, huaraches and pupusas are, and how to order the handmade Mexican plates at Alondra's in Nampa, Idaho.">
+<meta property="og:type" content="restaurant">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { masa:'#FBF6EC', cream:'#FFFDF7', ink:'#2A1A12', muted:'#6E5B4F',
+    brick:'#B5271E', brickd:'#7E1812', gold:'#E8A41C', goldsoft:'#F6E2B6',
+    cilantro:'#3E7D4F', rosa:'#D9468A', line:'#EADFCB', card:'#FFFFFF' },
+  fontFamily:{ display:['"Playfair Display"','serif'], body:['Mulish','system-ui','sans-serif'] }
+}}};
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Mulish',system-ui,sans-serif;background:#FBF6EC;color:#2A1A12}
+  h1,h2,h3,.disp{font-family:'Playfair Display',serif}
+  .marq{overflow:hidden;white-space:nowrap}
+  .marq__t{display:inline-block;animation:marq 32s linear infinite}
+  @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .cartrack{display:flex;gap:18px;width:max-content;animation:scrollx 60s linear infinite}
+  .carwrap:hover .cartrack{animation-play-state:paused}
+  @keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.marq__t,.cartrack{animation:none}}
+  .lb{position:fixed;inset:0;background:rgba(20,10,6,.92);z-index:90;display:none;align-items:center;justify-content:center}
+  .lb.open{display:flex}
+  .lb img{max-width:92vw;max-height:84vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .gitem{transition:transform .25s,box-shadow .25s,opacity .25s}
+  .gitem:hover{transform:translateY(-4px)}
+  .fade-hidden{display:none!important}
+  details>summary{list-style:none;cursor:pointer}
+  details>summary::-webkit-details-marker{display:none}
+  .ord-drawer{transition:transform .3s ease}
+  [data-i18n]{}
+  .qstep{user-select:none}
+  .lang-es{display:none}
+</style>
+</head>
+<body class="font-body text-ink bg-masa antialiased">
+
+<header class="sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-line">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16 gap-3">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="grid place-items-center w-9 h-9 rounded-full bg-brick text-gold">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11h16M6 11a6 6 0 0112 0M9 11V7M12 11V6M15 11V7" stroke-linecap="round"/><path d="M5 11v3a4 4 0 004 4h2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="leading-none">
+          <span class="block font-display font-extrabold text-[19px] text-ink">Alondra's</span>
+          <span class="block text-[10px] tracking-[.18em] uppercase text-muted">Store &amp; Taqueria</span>
+        </span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-[15px] font-semibold text-ink">
+        <a href="index.html" class="hover:text-brick transition-colors "><span data-i18n="nav_home" class="" >Home</span></a><a href="menu.html" class="hover:text-brick transition-colors "><span data-i18n="nav_menu" class="" >Menu &amp; Order</span></a><a href="index.html#story" class="hover:text-brick transition-colors "><span data-i18n="nav_story" class="" >Our Story</span></a><a href="index.html#reviews" class="hover:text-brick transition-colors "><span data-i18n="nav_reviews" class="" >Reviews</span></a><a href="index.html#visit" class="hover:text-brick transition-colors "><span data-i18n="nav_visit" class="" >Visit</span></a><a href="blog.html" class="hover:text-brick transition-colors text-brick font-extrabold"><span data-i18n="nav_journal" class="" >Journal</span></a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <span id="hoursBadge" class="hidden sm:inline-flex items-center gap-1.5 text-[12px] font-bold px-2.5 py-1.5 rounded-full border border-line bg-white">
+          <span id="hoursDot" class="w-2 h-2 rounded-full bg-cilantro"></span>
+          <span id="hoursTxt">&middot;&middot;&middot;</span>
+        </span>
+        <button id="langBtn" aria-pressed="false" class="text-[12px] font-extrabold px-2.5 py-1.5 rounded-full border border-line bg-white hover:border-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-brick" data-i18n="lang_label">Espanol</button>
+        <a href="menu.html#order" class="relative hidden sm:inline-flex items-center gap-1.5 text-[12px] font-extrabold px-3 py-1.5 rounded-full bg-brick text-white hover:bg-brickd">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M6 6L5 3H2"/></svg>
+          <span data-i18n="order">Order</span>
+          <span id="cartCount" class="hidden ml-0.5 min-w-[18px] text-center bg-gold text-ink rounded-full px-1 text-[11px]">0</span>
+        </a>
+        <a href="tel:+12084615779" class="inline-flex sm:hidden items-center justify-center w-9 h-9 rounded-full bg-brick text-white" aria-label="Call">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        </a>
+        <button id="navToggle" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-line bg-white" aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mobileNav" class="lg:hidden hidden border-t border-line bg-cream">
+    <nav class="max-w-6xl mx-auto px-5 py-3 flex flex-col gap-3 text-[16px] font-semibold">
+      M<a href="index.html" class="hover:text-brick transition-colors "><span data-i18n="nav_home" class="" >Home</span></a><a href="menu.html" class="hover:text-brick transition-colors "><span data-i18n="nav_menu" class="" >Menu &amp; Order</span></a><a href="index.html#story" class="hover:text-brick transition-colors "><span data-i18n="nav_story" class="" >Our Story</span></a><a href="index.html#reviews" class="hover:text-brick transition-colors "><span data-i18n="nav_reviews" class="" >Reviews</span></a><a href="index.html#visit" class="hover:text-brick transition-colors "><span data-i18n="nav_visit" class="" >Visit</span></a><a href="blog.html" class="hover:text-brick transition-colors text-brick font-extrabold"><span data-i18n="nav_journal" class="" >Journal</span></a>
+      <a href="tel:+12084615779" class="mt-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-brick text-white font-bold"><span data-i18n="call">Call</span> (208) 461-5779</a>
+    </nav>
+  </div>
+</header>
+
+<section class="bg-cream border-b border-line">
+  <div class="max-w-3xl mx-auto px-6 pt-12 pb-8 text-center">
+    <p class="text-brick font-bold tracking-[.16em] uppercase text-xs mb-3" data-i18n="jr_kicker">From the Journal</p>
+    <h1 class="font-display text-4xl sm:text-5xl font-extrabold leading-tight">
+      <span class="lang-en">Gorditas, Sopes, Huaraches &amp; Pupusas: A Guide to Alondra's Handmade Plates</span>
+      <span class="lang-es">Gorditas, Sopes, Huaraches y Pupusas: Guia de los Platillos Hechos a Mano de Alondra's</span>
+    </h1>
+    <p class="mt-4 text-muted"><span class="lang-en">A friendly guide to the handmade Mexican classics at Alondra's in Nampa, and how to order them.</span><span class="lang-es">Una guia amable de los clasicos mexicanos hechos a mano en Alondra's de Nampa, y como pedirlos.</span></p>
+  </div>
+</section>
+<article class="max-w-3xl mx-auto px-6 py-12 text-[17px] leading-relaxed text-ink/90">
+  
+<div class="bg-card rounded-2xl border border-line p-5 my-8 flex items-center gap-4 shadow-sm">
+  <span class="grid place-items-center w-12 h-12 rounded-full bg-brick text-gold shrink-0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a3 3 0 013 3v6a3 3 0 01-6 0V6a3 3 0 013-3z"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></span>
+  <div class="flex-1 min-w-0">
+    <div class="font-bold text-[15px]"><span class="lang-en">Listen: the 2-minute guide with Ava &amp; Marcus</span><span class="lang-es">Escucha: la guia de 2 minutos con Ava y Marcus</span></div>
+    <audio controls preload="none" class="mt-2 w-full"><source src="podcast.mp3" type="audio/mpeg"></audio>
+  </div>
+</div>
+
+  <div class="lang-en"><p>Walk into Alondra's on 3rd Street South and the first thing that hits you is the smell: masa toasting on the comal, salsa simmering, and something braising in the back. This is a small family kitchen in Nampa that does a handful of Mexican classics and does them by hand. If you are new to it, the menu of gorditas, sopes, huaraches and pupusas can look like a wall of unfamiliar words. Here is a friendly guide to what each one is, so you can order like a regular.</p></div><div class="lang-es"><p>Entra a Alondra's en la 3rd Street South y lo primero que te llega es el olor: la masa dorandose en el comal, la salsa hirviendo a fuego lento y algo cocinandose atras. Es una pequena cocina familiar en Nampa que hace unos cuantos clasicos mexicanos, todo a mano. Si es tu primera vez, el menu de gorditas, sopes, huaraches y pupusas puede parecer una lista de palabras desconocidas. Aqui tienes una guia amable de que es cada uno, para que ordenes como cliente de siempre.</p></div><div class="lang-en"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Gorditas: the stuffed pocket</h2><p>A gordita starts as a thick disc of corn masa that is griddled until it puffs, then split open like a pita and packed with filling. At a place that presses its own masa, the shell has a slightly crisp outside and a soft, almost creamy inside. Order one with carne, beans and cheese, and add a squeeze of lime and a spoon of salsa. It is hand food, a little messy, and deeply satisfying. The Gordita Combo comes with rice and beans if you want it as a full plate.</p></div><div class="lang-es"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Gorditas: la bolsita rellena</h2><p>Una gordita empieza como un disco grueso de masa de maiz que se cuece en el comal hasta que se infla, luego se abre como pita y se rellena. En un lugar que hace su propia masa, la cubierta queda crujiente por fuera y suave, casi cremosa, por dentro. Pidela con carne, frijoles y queso, y agrega un chorrito de limon y una cucharada de salsa. Es comida de mano, un poco desordenada y muy satisfactoria. El Gordita Combo viene con arroz y frijoles si la quieres como plato completo.</p></div><div class="lang-en"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Sopes and huaraches: the masa boats</h2><p>A sope is a small, thick round of masa with a pinched rim that holds a layer of beans, meat, lettuce, cheese and crema. A huarache is its bigger cousin, a long oval shaped like the sandal it is named after, loaded the same way. Both are about texture: a sturdy masa base that stays a little chewy under all the toppings. If you cannot decide, the Quesadilla y Sope Combo lets you try a sope alongside a quesadilla.</p></div><div class="lang-es"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Sopes y huaraches: las barquitas de masa</h2><p>Un sope es una ronda pequena y gruesa de masa con el borde pellizcado que sostiene una capa de frijoles, carne, lechuga, queso y crema. El huarache es su primo grande, un ovalo largo con la forma de la sandalia que le da el nombre, servido igual. Los dos se tratan de textura: una base de masa firme que se queda un poco chiclosa bajo todos los ingredientes. Si no te decides, el Quesadilla y Sope Combo te deja probar un sope junto a una quesadilla.</p></div><div class="lang-en"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Pupusas: the Salvadoran favorite</h2><p>Pupusas are the dish reviewers mention again and again. They come from El Salvador: two thin layers of masa pressed around a filling, usually cheese or beans, then griddled until golden and a little blistered. They are served with curtido, a tangy cabbage slaw, and a thin tomato salsa. Tear one open, pile on the curtido, and you understand why people drive across the valley for them. The Pupusa Combo turns them into a plate.</p></div><div class="lang-es"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Pupusas: el favorito salvadoreno</h2><p>Las pupusas son el platillo que los clientes mencionan una y otra vez. Vienen de El Salvador: dos capas delgadas de masa prensadas alrededor de un relleno, normalmente queso o frijol, cocidas en el comal hasta quedar doradas y un poco ampolladas. Se sirven con curtido, una ensalada de repollo acidita, y una salsa de tomate ligera. Abre una, ponle curtido encima, y entiendes por que la gente cruza el valle por ellas. El Pupusa Combo las convierte en plato.</p></div><div class="lang-en"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Beyond the masa: plates worth knowing</h2><p>If you want a knife-and-fork plate, Alondra's has those too. The Burrito Mojado, a wet burrito smothered in sauce and cheese, gets named in reviews as one of the best around, especially with adobada. Chilaquiles con huevo are a weekend staple: tortilla chips simmered in salsa and topped with eggs, the kind of thing regulars order for breakfast. There are enchiladas in red or green sauce, chile relleno, fajitas with steak or shrimp, and camarones a la diabla for anyone who likes heat. The menu, as one reviewer put it, covers what you want without being overwhelming.</p></div><div class="lang-es"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Mas alla de la masa: platos que vale la pena conocer</h2><p>Si quieres un plato de cuchillo y tenedor, Alondra's tambien los tiene. El Burrito Mojado, un burrito banado en salsa y queso, aparece en las resenas como uno de los mejores de la zona, sobre todo con adobada. Los chilaquiles con huevo son fijo de fin de semana: totopos cocidos en salsa y coronados con huevo, eso que los clientes piden de desayuno. Hay enchiladas en salsa roja o verde, chile relleno, fajitas de bistec o camaron, y camarones a la diabla para quien le gusta el picante. El menu, como dijo un cliente, tiene lo que quieres sin abrumar.</p></div><div class="lang-en"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>How to order like a regular</h2><p>Three tips. First, ask what is fresh that day; the person at the counter will steer you right, and reviewers love how they suggest the best things. Second, get a mix: one gordita, one pupusa, and a sope will show you the range of the masa. Third, plan around the hours. Alondra's is open Thursday through Monday and closed Tuesday and Wednesday, so a weekend breakfast or a Monday dinner is a safe bet. You can build your whole order on this site and send it by text, then just pick it up when it is ready.</p></div><div class="lang-es"><h2 class='font-display text-2xl font-bold text-brickd mt-8 mb-3'>Como ordenar como cliente de siempre</h2><p>Tres consejos. Primero, pregunta que esta fresco ese dia; la persona del mostrador te guia bien, y a los clientes les encanta como sugieren lo mejor. Segundo, pide variado: una gordita, una pupusa y un sope te muestran todo el rango de la masa. Tercero, planea segun el horario. Alondra's abre de jueves a lunes y cierra martes y miercoles, asi que un desayuno de fin de semana o una cena de lunes es buena apuesta. Puedes armar toda tu orden en este sitio y mandarla por mensaje, luego solo la recoges cuando este lista.</p></div><div class="lang-en"><p>That is the whole idea at Alondra's: nothing flashy, just real, homemade Mexican food made fresh and priced so a family can come back every week. Now that you know your gorditas from your huaraches, the only hard part is deciding what to try first.</p></div><div class="lang-es"><p>Esa es toda la idea en Alondra's: nada de lujos, solo comida mexicana casera y de verdad, hecha fresca y a un precio para que una familia regrese cada semana. Ahora que distingues tus gorditas de tus huaraches, lo unico dificil es decidir que probar primero.</p></div>
+  <div class="grid sm:grid-cols-2 gap-4 mt-12"><figure class="bg-cream rounded-2xl border border-line p-5"><div class="flex items-center gap-2 mb-2"><span class="text-gold tracking-tight" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg></span></div><blockquote class="text-sm text-ink/90">&ldquo;Staff was super friendly, the service was very fast and most importantly the food was amazing. Had the burrito mojado with adobada and it was one of the best burritos I have had in a long, long time.&rdquo;</blockquote><figcaption class="mt-2 text-xs text-muted font-semibold">Jonah Winter</figcaption></figure><figure class="bg-cream rounded-2xl border border-line p-5"><div class="flex items-center gap-2 mb-2"><span class="text-gold tracking-tight" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="inline -mt-0.5"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.4-3.4L5.2 21l1.2-7-5-4.9 7-.9z"/></svg></span></div><blockquote class="text-sm text-ink/90">&ldquo;The menu covers all the items you could want without being overwhelming. It&#x27;s like a deli atmosphere but with home cooked meals. Homemade pupusas. The meals are very reasonably priced.&rdquo;</blockquote><figcaption class="mt-2 text-xs text-muted font-semibold">Dianna A</figcaption></figure></div>
+  <div class="mt-12 text-center bg-brickd text-goldsoft rounded-2xl p-8">
+    <h2 class="font-display text-2xl font-extrabold text-white"><span class="lang-en">Hungry yet?</span><span class="lang-es">Ya te dio hambre?</span></h2>
+    <p class="mt-2 text-goldsoft/85"><span class="lang-en">Build your order and send it straight to the kitchen.</span><span class="lang-es">Arma tu orden y mandala directo a la cocina.</span></p>
+    <a href="menu.html#order" class="inline-flex mt-5 items-center gap-2 px-6 py-3 rounded-full bg-gold text-ink font-extrabold hover:bg-white"><span data-i18n="hero_cta1">Build your order</span><span aria-hidden="true">&rarr;</span></a>
+  </div>
+</article>
+
+<footer class="bg-brickd text-goldsoft mt-2">
+  <div class="max-w-6xl mx-auto px-6 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <div class="font-display font-extrabold text-2xl text-white">Alondra's</div>
+      <div class="text-[11px] tracking-[.2em] uppercase text-gold mt-1">Store &amp; Taqueria</div>
+      <p class="mt-4 text-sm text-goldsoft/80 max-w-xs" data-i18n="foot_tag">Family Mexican kitchen & taqueria</p>
+      <div class="mt-4 flex items-center gap-2 text-sm"><span class="text-gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>4.5 &middot; 380 Google reviews</span></div>
+      <a href="https://www.facebook.com/Alondrastaqueria/" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 text-sm text-goldsoft hover:text-white">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
+        Facebook
+      </a>
+    </div>
+    <div>
+      <h3 class="font-display text-lg text-white mb-3" data-i18n="foot_hours">Hours</h3>
+      <div class="text-sm text-goldsoft/90"><div class="flex justify-between gap-6 py-1 border-b border-white/10"><span data-i18n="day_monday">Monday</span><span>10 AM to 8 PM</span></div><div class="flex justify-between gap-6 py-1 border-b border-white/10"><span data-i18n="day_tuesday">Tuesday</span><span><span class="text-brick font-semibold" data-i18n="visit_closed">Closed</span></span></div><div class="flex justify-between gap-6 py-1 border-b border-white/10"><span data-i18n="day_wednesday">Wednesday</span><span><span class="text-brick font-semibold" data-i18n="visit_closed">Closed</span></span></div><div class="flex justify-between gap-6 py-1 border-b border-white/10"><span data-i18n="day_thursday">Thursday</span><span>10 AM to 8 PM</span></div><div class="flex justify-between gap-6 py-1 border-b border-white/10"><span data-i18n="day_friday">Friday</span><span>10 AM to 8 PM</span></div><div class="flex justify-between gap-6 py-1 border-b border-white/10"><span data-i18n="day_saturday">Saturday</span><span>10 AM to 8 PM</span></div><div class="flex justify-between gap-6 py-1 border-b border-white/10"><span data-i18n="day_sunday">Sunday</span><span>10 AM to 7 PM</span></div></div>
+    </div>
+    <div>
+      <h3 class="font-display text-lg text-white mb-3" data-i18n="foot_find">Find us</h3>
+      <p class="text-sm text-goldsoft/90">515 3rd St S<br>Nampa, ID 83651</p>
+      <a href="tel:+12084615779" class="block mt-3 text-sm text-goldsoft hover:text-white">(208) 461-5779</a>
+      <a href="https://www.google.com/maps/place/Alondra's+Restaurant/@43.5746,-116.5637,17z" target="_blank" rel="noopener" class="inline-block mt-3 text-sm font-bold text-gold hover:text-white" data-i18n="visit_find">Find us</a>
+    </div>
+    <div>
+      <h3 class="font-display text-lg text-white mb-3" data-i18n="foot_menu">Menu</h3>
+      <ul class="text-sm text-goldsoft/90 space-y-1.5">
+        <li><a href="menu.html" class="hover:text-white" data-i18n="nav_menu">Menu & Order</a></li>
+        <li><a href="index.html#story" class="hover:text-white" data-i18n="nav_story">Our Story</a></li>
+        <li><a href="index.html#reviews" class="hover:text-white" data-i18n="nav_reviews">Reviews</a></li>
+        <li><a href="blog.html" class="hover:text-white" data-i18n="nav_journal">Journal</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[12px] text-goldsoft/70">
+      <span>&copy; 2026 Alondra's Restaurant &middot; <span data-i18n="foot_rights">Family owned in Nampa, Idaho.</span></span>
+      <span data-i18n="foot_built">Site by BuildMyTribe</span>
+    </div>
+  </div>
+</footer>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Gorditas, Sopes, Huaraches & Pupusas: A Guide to Alondra's Handmade Plates", "author": {"@type": "Organization", "name": "Alondra's Restaurant"}, "publisher": {"@type": "Organization", "name": "Alondra's Restaurant"}, "image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHk6pS2oATY1hQyGMPCg7P0pQgAxlOe7lcGFOZsWvLwuMqyeHlgxJqAoeLoTdnS8x0f0AciWXO4LydCZC50mH35VIPakGRhE880WC2idd5VyAtrO2BjayqR-tiDNXwjOVOmnfVsLsjkvvaq=s1600", "datePublished": "2026-06-26", "mainEntityOfPage": "https://alondras-restaurant-nampa.vercel.app/blog.html"}]</script>
+<script>
+(function(){
+  var I18N = {"nav_home": {"en": "Home", "es": "Inicio"}, "nav_menu": {"en": "Menu & Order", "es": "Menu y Ordenar"}, "nav_story": {"en": "Our Story", "es": "Nuestra Historia"}, "nav_visit": {"en": "Visit", "es": "Visitar"}, "nav_reviews": {"en": "Reviews", "es": "Resenas"}, "nav_journal": {"en": "Journal", "es": "Blog"}, "call": {"en": "Call", "es": "Llamar"}, "order": {"en": "Order", "es": "Ordenar"}, "open_now": {"en": "Open now", "es": "Abierto"}, "closed_now": {"en": "Closed", "es": "Cerrado"}, "hero_kicker": {"en": "Family Mexican kitchen & taqueria in Nampa", "es": "Cocina mexicana familiar y taqueria en Nampa"}, "hero_title": {"en": "Home cooking, the way abuela meant it", "es": "Comida casera, como la hacia la abuela"}, "hero_sub": {"en": "Handmade gorditas, pupusas, tacos and chilaquiles, served in a warm little spot on 3rd Street South. No frills, just real Mexican food made fresh every day.", "es": "Gorditas, pupusas, tacos y chilaquiles hechos a mano, en un rinconcito acogedor en la 3rd Street South. Sin lujos, solo comida mexicana de verdad, fresca todos los dias."}, "hero_cta1": {"en": "Build your order", "es": "Arma tu orden"}, "hero_cta2": {"en": "See the menu", "es": "Ver el menu"}, "stat_rating": {"en": "rating on Google", "es": "de calificacion en Google"}, "stat_reviews": {"en": "Google reviews", "es": "resenas en Google"}, "stat_made": {"en": "Made fresh", "es": "Hecho fresco"}, "stat_made_v": {"en": "by hand, daily", "es": "a mano, a diario"}, "why_title": {"en": "Why folks keep coming back", "es": "Por que la gente regresa"}, "why_sub": {"en": "A small family kitchen that does a few things and does them right.", "es": "Una pequena cocina familiar que hace pocas cosas y las hace bien."}, "why1_t": {"en": "Handmade masa", "es": "Masa hecha a mano"}, "why1_b": {"en": "Gorditas, sopes, huaraches and pupusas pressed fresh, not pulled from a freezer.", "es": "Gorditas, sopes, huaraches y pupusas hechos al momento, no sacados del congelador."}, "why2_t": {"en": "Family run", "es": "Negocio familiar"}, "why2_b": {"en": "The same friendly faces who greet you, take your order and remember your usual.", "es": "Las mismas caras amables que te saludan, toman tu orden y recuerdan tu platillo de siempre."}, "why3_t": {"en": "Fair prices", "es": "Precios justos"}, "why3_b": {"en": "Reviewers say it again and again: real, homemade Mexican food that won't empty your wallet.", "es": "Los clientes lo repiten: comida mexicana casera y de verdad, sin vaciar la cartera."}, "why4_t": {"en": "Made to order", "es": "Hecho al momento"}, "why4_b": {"en": "Chilaquiles, fajitas and wet burritos cooked when you order, the way home cooking should be.", "es": "Chilaquiles, fajitas y burritos mojados hechos cuando ordenas, como debe ser la comida casera."}, "gal_title": {"en": "A look at the plates", "es": "Un vistazo a los platillos"}, "gal_sub": {"en": "Real photos from Alondra's. Filter the gallery, then tap any photo to view it.", "es": "Fotos reales de Alondra's. Filtra la galeria y toca cualquier foto para verla."}, "gal_all": {"en": "All", "es": "Todo"}, "gal_food": {"en": "The Food", "es": "La Comida"}, "gal_spot": {"en": "The Spot", "es": "El Lugar"}, "gal_caption": {"en": "Tap any photo to open it. Use the arrow keys to move through, Esc to close.", "es": "Toca una foto para abrirla. Usa las flechas para moverte y Esc para cerrar."}, "ord_title": {"en": "Build your order", "es": "Arma tu orden"}, "ord_sub": {"en": "Pick what you want, tell us pickup or delivery, and send it straight to the kitchen by text. We'll reply with your total and a time. No payment online.", "es": "Elige lo que quieras, dinos si es para recoger o a domicilio, y mandalo directo a la cocina por mensaje. Te respondemos con tu total y la hora. Sin pagos en linea."}, "ord_type": {"en": "Order type", "es": "Tipo de orden"}, "ord_pickup": {"en": "Pickup", "es": "Para recoger"}, "ord_delivery": {"en": "Delivery", "es": "A domicilio"}, "ord_name": {"en": "Your name", "es": "Tu nombre"}, "ord_name_ph": {"en": "Name for the order", "es": "Nombre para la orden"}, "ord_add": {"en": "Add", "es": "Agregar"}, "ord_added": {"en": "Added", "es": "Agregado"}, "ord_your": {"en": "Your order", "es": "Tu orden"}, "ord_empty": {"en": "Nothing added yet. Tap Add on any item.", "es": "Aun no hay nada. Toca Agregar en un platillo."}, "ord_note_ph": {"en": "Notes (e.g. no onions, extra salsa)", "es": "Notas (ej. sin cebolla, salsa extra)"}, "ord_note_label": {"en": "Add a note", "es": "Agregar una nota"}, "ord_send_sms": {"en": "Send order by text", "es": "Enviar orden por mensaje"}, "ord_send_email": {"en": "Send by email", "es": "Enviar por correo"}, "ord_copy": {"en": "Copy order", "es": "Copiar orden"}, "ord_call": {"en": "Call to order", "es": "Llamar para ordenar"}, "ord_copied": {"en": "Copied!", "es": "Copiado!"}, "ord_price_note": {"en": "Prices are confirmed by the restaurant when you send your order, so totals stay current.", "es": "Los precios los confirma el restaurante cuando mandas tu orden, asi siempre estan al dia."}, "ord_remove": {"en": "Remove", "es": "Quitar"}, "menu_title": {"en": "The full menu", "es": "El menu completo"}, "menu_sub": {"en": "Everything Alondra's makes, all handmade. Build your order below and send it by text.", "es": "Todo lo que hace Alondra's, hecho a mano. Arma tu orden abajo y mandala por mensaje."}, "story_kicker": {"en": "Our Story", "es": "Nuestra Historia"}, "story_title": {"en": "A little family kitchen on 3rd Street", "es": "Una pequena cocina familiar en la 3rd Street"}, "story_p1": {"en": "Alondra's is the kind of place regulars call a converted old house with real home cooking inside. Walk in and it smells like a Sunday kitchen: masa on the griddle, salsa on the stove, and somebody who greets you like family.", "es": "Alondra's es de esos lugares que los clientes llaman una casita con comida casera de verdad adentro. Entras y huele a cocina de domingo: masa en el comal, salsa en la estufa, y alguien que te recibe como familia."}, "story_p2": {"en": "Everything is made by hand, from the gorditas and pupusas to the chilaquiles and wet burritos. The menu covers what you want without being overwhelming, and the prices keep folks coming back every week.", "es": "Todo se hace a mano, desde las gorditas y pupusas hasta los chilaquiles y los burritos mojados. El menu tiene lo que quieres sin abrumar, y los precios hacen que la gente regrese cada semana."}, "story_badge": {"en": "Store & Taqueria", "es": "Tienda y Taqueria"}, "rev_title": {"en": "What Nampa says", "es": "Lo que dice Nampa"}, "rev_sub": {"en": "Real, unedited Google reviews from people who eat here.", "es": "Resenas reales de Google de la gente que come aqui."}, "visit_title": {"en": "Come visit", "es": "Ven a visitarnos"}, "visit_hours": {"en": "Hours", "es": "Horario"}, "visit_find": {"en": "Find us", "es": "Encuentranos"}, "visit_closed": {"en": "Closed", "es": "Cerrado"}, "jr_kicker": {"en": "From the Journal", "es": "Del Blog"}, "jr_title": {"en": "A guide to Alondra's handmade plates", "es": "Guia de los platillos hechos a mano de Alondra's"}, "jr_sub": {"en": "Gorditas, sopes, huaraches and pupusas, what they are and how to order like a regular.", "es": "Gorditas, sopes, huaraches y pupusas: que son y como ordenar como cliente de siempre."}, "jr_read": {"en": "Read the guide", "es": "Leer la guia"}, "faq_title": {"en": "Good to know", "es": "Bueno saber"}, "q1": {"en": "Do you take orders by phone?", "es": "Toman ordenes por telefono?"}, "a1": {"en": "Yes. Build your order on this page and send it by text, or just call us at (208) 461-5779 and we'll get it started.", "es": "Si. Arma tu orden en esta pagina y mandala por mensaje, o llamanos al (208) 461-5779 y la empezamos."}, "q2": {"en": "What days are you open?", "es": "Que dias abren?"}, "a2": {"en": "We're open Thursday through Monday, and closed Tuesday and Wednesday. See the full hours below.", "es": "Abrimos de jueves a lunes, y cerramos martes y miercoles. Mira el horario completo abajo."}, "q3": {"en": "Is the food really all handmade?", "es": "De verdad todo es hecho a mano?"}, "a3": {"en": "Yes, the masa for the gorditas, sopes, huaraches and pupusas is pressed fresh, and the plates are cooked to order.", "es": "Si, la masa de las gorditas, sopes, huaraches y pupusas se hace al momento, y los platillos se cocinan al instante."}, "q4": {"en": "Do you have vegetarian options?", "es": "Tienen opciones vegetarianas?"}, "a4": {"en": "We do, like cheese empanadas, cheese quesadillas, and bean-based plates. Just ask when you order.", "es": "Si, como empanadas de queso, quesadillas de queso y platillos con frijoles. Solo pregunta al ordenar."}, "foot_tag": {"en": "Family Mexican kitchen & taqueria", "es": "Cocina mexicana familiar y taqueria"}, "foot_hours": {"en": "Hours", "es": "Horario"}, "foot_find": {"en": "Find us", "es": "Encuentranos"}, "foot_menu": {"en": "Menu", "es": "Menu"}, "foot_rights": {"en": "Family owned in Nampa, Idaho.", "es": "Negocio familiar en Nampa, Idaho."}, "foot_built": {"en": "Site by BuildMyTribe", "es": "Sitio por BuildMyTribe"}, "lang_label": {"en": "Espanol", "es": "English"}, "day_mon": {"en": "Monday", "es": "Lunes"}, "day_tue": {"en": "Tuesday", "es": "Martes"}, "day_wed": {"en": "Wednesday", "es": "Miercoles"}, "day_thu": {"en": "Thursday", "es": "Jueves"}, "day_fri": {"en": "Friday", "es": "Viernes"}, "day_sat": {"en": "Saturday", "es": "Sabado"}, "day_sun": {"en": "Sunday", "es": "Domingo"}, "sec_platillos": {"en": "Plates", "es": "Platillos"}, "md_gordita-combo": {"en": "Handmade gorditas with rice and beans", "es": "Gorditas hechas a mano con arroz y frijoles"}, "md_empanada-combo": {"en": "Three empanadas with rice and beans", "es": "Tres empanadas con arroz y frijoles"}, "md_tostada-combo": {"en": "Four tostadas with your choice of meat", "es": "Cuatro tostadas con tu opcion de carne"}, "md_taco-combo": {"en": "Tacos served with rice and beans", "es": "Tacos servidos con arroz y frijoles"}, "md_sope-combo": {"en": "Handmade sopes with rice and beans", "es": "Sopes hechos a mano con arroz y frijoles"}, "md_pupusa-combo": {"en": "Homemade pupusas, a house favorite", "es": "Pupusas caseras, favorito de la casa"}, "md_quesadilla-asada-combo": {"en": "Grilled steak quesadilla plate", "es": "Plato de quesadilla de asada"}, "md_quesadilla-sope-combo": {"en": "Quesadilla paired with a sope", "es": "Quesadilla acompanada de un sope"}, "md_tostada-enchilada-combo": {"en": "Tostada paired with an enchilada", "es": "Tostada acompanada de una enchilada"}, "md_relleno-enchilada-combo": {"en": "Chile relleno with an enchilada", "es": "Chile relleno con una enchilada"}, "md_flautas-combo": {"en": "Crispy chicken flautas plate", "es": "Plato de flautas de pollo"}, "md_chicken-fajita-combo": {"en": "Chicken fajitas with rice and beans", "es": "Fajitas de pollo con arroz y frijoles"}, "md_fajitas-camaron": {"en": "Shrimp fajitas, cooked to order", "es": "Fajitas de camaron, hechas al momento"}, "md_enchiladas-suizas": {"en": "Enchiladas in a green sauce", "es": "Enchiladas en salsa verde"}, "md_enchiladas-rojas": {"en": "Enchiladas in a red sauce", "es": "Enchiladas en salsa roja"}, "md_burrito-mojado": {"en": "Wet burrito smothered in sauce", "es": "Burrito mojado banado en salsa"}, "md_carne-chile-rojo": {"en": "Pork in a red chile sauce", "es": "Carne en salsa de chile rojo"}, "md_bistec-ranchero": {"en": "Steak ranchero with rice and beans", "es": "Bistec ranchero con arroz y frijoles"}, "md_camarones-diabla": {"en": "Shrimp in a spicy diabla sauce", "es": "Camarones en salsa a la diabla"}, "md_chilaquiles-huevo": {"en": "Chilaquiles topped with eggs", "es": "Chilaquiles con huevo encima"}, "md_chilaquiles-sin": {"en": "Chilaquiles without eggs", "es": "Chilaquiles sin huevo"}, "md_quesadilla-kids": {"en": "Cheese quesadilla for the little ones", "es": "Quesadilla de queso para los ninos"}, "sec_antojitos": {"en": "A La Carte", "es": "A La Carta"}, "md_taco": {"en": "Single taco, your choice of meat", "es": "Taco, con tu opcion de carne"}, "md_torta": {"en": "Mexican sandwich on a bolillo roll", "es": "Torta en pan bolillo"}, "md_sope": {"en": "Handmade masa sope", "es": "Sope de masa hecho a mano"}, "md_huarache": {"en": "Long handmade masa base, loaded", "es": "Base de masa alargada, bien servida"}, "md_burrito": {"en": "Flour tortilla burrito", "es": "Burrito de tortilla de harina"}, "md_pupusa": {"en": "Homemade pupusa", "es": "Pupusa casera"}, "md_gordita": {"en": "Stuffed handmade gordita", "es": "Gordita hecha a mano y rellena"}, "md_quesadilla": {"en": "Folded quesadilla", "es": "Quesadilla doblada"}, "md_empanada-queso": {"en": "Cheese empanada", "es": "Empanada de queso"}, "md_empanada-carne": {"en": "Beef empanada", "es": "Empanada de carne"}};
+  var HOURS = [[10, 19], [10, 20], null, null, [10, 20], [10, 20], [10, 20]]; // index 0=Sun..6=Sat
+  var TZ = 'America/Boise';
+
+  /* ---------- language ---------- */
+  function getLang(){ try{return localStorage.getItem('alondra_lang')||'en';}catch(e){return 'en';} }
+  function applyLang(l){
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k=el.getAttribute('data-i18n'); if(I18N[k]) el.textContent=I18N[k][l]||I18N[k].en;
+    });
+    document.querySelectorAll('[data-i18n-ph]').forEach(function(el){
+      var k=el.getAttribute('data-i18n-ph'); if(I18N[k]) el.setAttribute('placeholder', I18N[k][l]||I18N[k].en);
+    });
+    document.querySelectorAll('[data-i18n-al]').forEach(function(el){
+      var k=el.getAttribute('data-i18n-al'); if(I18N[k]) el.setAttribute('aria-label', I18N[k][l]||I18N[k].en);
+    });
+    document.querySelectorAll('.lang-en').forEach(function(el){ el.style.display = (l==='en')?'':'none'; });
+    document.querySelectorAll('.lang-es').forEach(function(el){ el.style.display = (l==='es')?'':'none'; });
+    var b=document.getElementById('langBtn');
+    if(b){ b.textContent = (l==='en'?I18N.lang_label.en:I18N.lang_label.es); b.setAttribute('aria-pressed', l==='es'?'true':'false'); }
+    try{localStorage.setItem('alondra_lang',l);}catch(e){}
+    renderCart();
+    updateHours();
+  }
+  window.__lang=getLang();
+  document.addEventListener('DOMContentLoaded',function(){
+    applyLang(window.__lang);
+    var b=document.getElementById('langBtn');
+    if(b) b.addEventListener('click',function(){ window.__lang = (getLang()==='en'?'es':'en'); applyLang(window.__lang); });
+    var nt=document.getElementById('navToggle'), mn=document.getElementById('mobileNav');
+    if(nt&&mn) nt.addEventListener('click',function(){ var o=mn.classList.toggle('hidden')===false; nt.setAttribute('aria-expanded', o?'true':'false'); });
+    updateHours(); setInterval(updateHours, 60000);
+    initGallery(); initCart();
+  });
+
+  /* ---------- live hours (America/Boise) ---------- */
+  function boiseNow(){
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var o={}; p.forEach(function(x){o[x.type]=x.value;});
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var hh=parseInt(o.hour,10); if(hh===24) hh=0;
+    return {d:map[o.weekday], m:hh*60+parseInt(o.minute,10)};
+  }
+  function hhmm(mins){ var h=Math.floor(mins/60), m=mins%60; var ap=h<12?'AM':'PM'; var hr=h%12; if(hr===0)hr=12; return hr+(m?(':'+(m<10?'0':'')+m):'')+' '+ap; }
+  function updateHours(){
+    var txt=document.getElementById('hoursTxt'), dot=document.getElementById('hoursDot'), badge=document.getElementById('hoursBadge');
+    if(!txt) return;
+    var n=boiseNow(), today=HOURS[n.d], l=getLang();
+    var openNow=false, closeM=null;
+    if(today){ var o=today[0]*60, c=today[1]*60; if(n.m>=o && n.m<c){openNow=true; closeM=c;} }
+    var L={en:{open:'Open now',closed:'Closed',closes:'closes',opens:'Opens'},es:{open:'Abierto',closed:'Cerrado',closes:'cierra',opens:'Abre'}}[l];
+    if(openNow){
+      txt.textContent = L.open+' \u00b7 '+L.closes+' '+hhmm(closeM);
+      if(dot) dot.style.background='#3E7D4F';
+      if(badge) badge.classList.remove('text-brick');
+    } else {
+      // find next open day
+      var nextTxt=L.closed, found=false;
+      for(var i=0;i<8;i++){ var di=(n.d+i)%7; var h=HOURS[di]; if(h){ if(i===0 && n.m<h[0]*60){ nextTxt=L.closed+' \u00b7 '+L.opens+' '+hhmm(h[0]*60); found=true; break;} if(i>0){ var dn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][di]; var dk={Sun:'day_sun',Mon:'day_mon',Tue:'day_tue',Wed:'day_wed',Thu:'day_thu',Fri:'day_fri',Sat:'day_sat'}[dn]; nextTxt=L.closed+' \u00b7 '+L.opens+' '+(I18N[dk][l])+' '+hhmm(h[0]*60); found=true; break; } } }
+      txt.textContent=nextTxt;
+      if(dot) dot.style.background='#B5271E';
+    }
+  }
+
+  /* ---------- gallery filter + lightbox ---------- */
+  function initGallery(){
+    var grid=document.getElementById('galGrid'); if(!grid) return;
+    var items=[].slice.call(grid.querySelectorAll('.gitem'));
+    var chips=[].slice.call(document.querySelectorAll('.galchip'));
+    chips.forEach(function(ch){ ch.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('bg-brick','text-white');c.classList.add('bg-white','text-ink');c.setAttribute('aria-pressed','false');});
+      ch.classList.add('bg-brick','text-white');ch.classList.remove('bg-white','text-ink');ch.setAttribute('aria-pressed','true');
+      var f=ch.getAttribute('data-filter');
+      items.forEach(function(it){ var ok=(f==='all'||it.getAttribute('data-cat')===f); it.classList.toggle('fade-hidden',!ok); });
+    });});
+    // lightbox
+    var lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg');
+    var vis=function(){ return items.filter(function(it){return !it.classList.contains('fade-hidden');}); };
+    var cur=0;
+    function open(i){ var v=vis(); cur=i; lbimg.src=v[i].getAttribute('data-full'); lbimg.alt=v[i].querySelector('img').alt; lb.classList.add('open'); lb.focus(); }
+    function close(){ lb.classList.remove('open'); lbimg.src=''; }
+    function move(d){ var v=vis(); cur=(cur+d+v.length)%v.length; lbimg.src=v[cur].getAttribute('data-full'); lbimg.alt=v[cur].querySelector('img').alt; }
+    items.forEach(function(it,i){ it.addEventListener('click',function(){ open(vis().indexOf(it)); });
+      it.setAttribute('tabindex','0'); it.setAttribute('role','button');
+      it.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault(); open(vis().indexOf(it));}}); });
+    if(lb){ lb.addEventListener('click',function(e){ if(e.target===lb||e.target.id==='lbclose') close(); });
+      document.addEventListener('keydown',function(e){ if(!lb.classList.contains('open'))return; if(e.key==='Escape')close(); if(e.key==='ArrowRight')move(1); if(e.key==='ArrowLeft')move(-1); });
+      var nx=document.getElementById('lbnext'), pv=document.getElementById('lbprev');
+      if(nx)nx.addEventListener('click',function(e){e.stopPropagation();move(1);});
+      if(pv)pv.addEventListener('click',function(e){e.stopPropagation();move(-1);});
+    }
+  }
+
+  /* ---------- order cart ---------- */
+  var CART={items:{},type:'pickup',name:''};
+  function loadCart(){ try{var s=JSON.parse(localStorage.getItem('alondra_cart')); if(s&&s.items)CART=s;}catch(e){} }
+  function saveCart(){ try{localStorage.setItem('alondra_cart',JSON.stringify(CART));}catch(e){} }
+  function cartQty(){ var n=0; for(var k in CART.items) n+=CART.items[k].q; return n; }
+  function initCart(){
+    loadCart();
+    document.querySelectorAll('[data-add]').forEach(function(btn){
+      btn.addEventListener('click',function(){ var id=btn.getAttribute('data-add'), nm=btn.getAttribute('data-name');
+        if(!CART.items[id])CART.items[id]={name:nm,q:0,note:''}; CART.items[id].q++; saveCart(); renderCart(); flash(btn); });
+    });
+    var pre=new URLSearchParams(location.search).get('add');
+    if(pre){ var b=document.querySelector('[data-add="'+pre+'"]'); if(b){b.click(); var os=document.getElementById('order'); if(os)setTimeout(function(){os.scrollIntoView({behavior:'smooth'});},200);} }
+    var ti=document.getElementById('ordName'); if(ti){ ti.value=CART.name||''; ti.addEventListener('input',function(){CART.name=ti.value;saveCart();}); }
+    document.querySelectorAll('[data-otype]').forEach(function(r){ r.addEventListener('click',function(){ CART.type=r.getAttribute('data-otype'); saveCart(); renderCart(); }); });
+    renderCart();
+  }
+  function flash(btn){ var l=getLang(); var o=btn.getAttribute('data-orig')||btn.textContent; btn.setAttribute('data-orig',o); btn.textContent=I18N.ord_added[l]; btn.classList.add('bg-cilantro','text-white'); setTimeout(function(){btn.textContent=I18N.ord_add[l]; btn.classList.remove('bg-cilantro','text-white');},900); }
+  function renderCart(){
+    var l=getLang();
+    var cc=document.getElementById('cartCount'); var q=cartQty();
+    if(cc){ cc.textContent=q; cc.classList.toggle('hidden',q===0); }
+    var list=document.getElementById('ordList'); if(!list){ return; }
+    var keys=Object.keys(CART.items);
+    // order type buttons state
+    document.querySelectorAll('[data-otype]').forEach(function(r){ var on=r.getAttribute('data-otype')===CART.type; r.classList.toggle('bg-brick',on); r.classList.toggle('text-white',on); r.classList.toggle('bg-white',!on); r.classList.toggle('text-ink',!on); r.setAttribute('aria-pressed',on?'true':'false'); });
+    if(keys.length===0){ list.innerHTML='<p class="text-muted text-sm py-6 text-center" data-i18n="ord_empty">'+I18N.ord_empty[l]+'</p>'; }
+    else {
+      var h='';
+      keys.forEach(function(k){ var it=CART.items[k];
+        h+='<div class="py-3 border-b border-line">'
+         +'<div class="flex items-center gap-3">'
+         +'<div class="flex items-center rounded-full border border-line overflow-hidden">'
+         +'<button class="qstep w-8 h-8 text-lg leading-none hover:bg-masa" data-dec="'+k+'" aria-label="-">&minus;</button>'
+         +'<span class="w-7 text-center font-bold">'+it.q+'</span>'
+         +'<button class="qstep w-8 h-8 text-lg leading-none hover:bg-masa" data-inc="'+k+'" aria-label="+">+</button>'
+         +'</div>'
+         +'<span class="flex-1 font-semibold text-[15px]">'+it.name+'</span>'
+         +'<button class="text-muted hover:text-brick text-xs font-bold" data-del="'+k+'">'+I18N.ord_remove[l]+'</button>'
+         +'</div>'
+         +'<input data-note="'+k+'" value="'+(it.note||'').replace(/"/g,'&quot;')+'" class="mt-2 w-full text-[13px] px-3 py-1.5 rounded-lg border border-line bg-masa/50" placeholder="'+I18N.ord_note_ph[l]+'">'
+         +'</div>';
+      });
+      list.innerHTML=h;
+      list.querySelectorAll('[data-inc]').forEach(function(b){b.addEventListener('click',function(){CART.items[b.getAttribute('data-inc')].q++;saveCart();renderCart();});});
+      list.querySelectorAll('[data-dec]').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-dec');CART.items[k].q--;if(CART.items[k].q<=0)delete CART.items[k];saveCart();renderCart();});});
+      list.querySelectorAll('[data-del]').forEach(function(b){b.addEventListener('click',function(){delete CART.items[b.getAttribute('data-del')];saveCart();renderCart();});});
+      list.querySelectorAll('[data-note]').forEach(function(inp){inp.addEventListener('input',function(){var k=inp.getAttribute('data-note');if(CART.items[k]){CART.items[k].note=inp.value;saveCart();}});});
+    }
+  }
+  function orderText(){
+    var l=getLang(); var keys=Object.keys(CART.items); var lines=[];
+    lines.push((l==='es'?'Orden para ':'Order for ')+'Alondra\'s Restaurant');
+    lines.push((l==='es'?'Tipo: ':'Type: ')+(CART.type==='delivery'?I18N.ord_delivery[l]:I18N.ord_pickup[l]));
+    if(CART.name) lines.push((l==='es'?'Nombre: ':'Name: ')+CART.name);
+    lines.push('');
+    keys.forEach(function(k){var it=CART.items[k]; lines.push(it.q+'x '+it.name+(it.note?(' ('+it.note+')'):''));});
+    lines.push('');
+    lines.push(l==='es'?'Por favor confirmen mi total y la hora. Gracias!':'Please confirm my total and a time. Thank you!');
+    return lines.join('\n');
+  }
+  window.__sendOrder=function(kind){
+    if(cartQty()===0){ return; }
+    var body=encodeURIComponent(orderText());
+    if(kind==='sms'){ location.href='sms:12084615779?&body='+body; }
+    else if(kind==='email'){ location.href='mailto:?subject='+encodeURIComponent("Alondra's order")+'&body='+body; }
+    else if(kind==='copy'){ var l=getLang(); navigator.clipboard.writeText(orderText()).then(function(){ var b=document.getElementById('copyBtn'); if(b){var o=b.textContent;b.textContent=I18N.ord_copied[l];setTimeout(function(){b.textContent=I18N.ord_copy[l];},1200);} }); }
+  };
+})();
+</script>
+
+</body></html>

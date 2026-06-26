@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alondras-restaurant-nampa.vercel.app/sitemap.xml
